@@ -1,0 +1,5 @@
+CI failed on this branch's pull request. The failed jobs' log is piped in.
+Find the cause and fix the code, not the tests: don't delete, skip or loosen a test.
+If a test looks wrong, stop and say why instead of changing it.
+Run npm test, and commit only when it passes.
+End with one line: tests added, changed, removed or weakened, or "none".

@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": ["Bash(gh pr *)"],
+    "deny": [
+      "Bash(gh pr merge *)",
+      "Bash(gh pr ready *)",
+      "Bash(git push origin main*)",
+      "Bash(git push --force*)",
+      "Bash(git push -f*)"
+    ]
+  }
+}

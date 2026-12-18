@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "jq -r '.tool_input.command' | grep -q -- '--no-verify' && { echo 'Commit without --no-verify, so the pre-commit checks run.' >&2; exit 2; }; exit 0"
+          }
+        ]
+      }
+    ]
+  }
+}
